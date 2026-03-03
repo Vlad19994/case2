@@ -1,5 +1,4 @@
 import math
-import sys
 
 Min_value = 1
 Max_value = 1000
@@ -36,7 +35,7 @@ def ask_restart():
         main()
     else:
         print("До свидания!")
-        sys.exit()
+        raise SystemExit
 
 def main():
     print ("Вычисление факториала")
